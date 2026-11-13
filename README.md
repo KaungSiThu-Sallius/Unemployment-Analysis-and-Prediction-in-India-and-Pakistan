@@ -2,7 +2,7 @@
 
 This project analyzes unemployment trends in India and Pakistan using data visualization and machine learning. By identifying key socio-economic drivers and forecasting future rates, it provides actionable insights for data-driven economic decision-making.
 
-➡️ **[Live Demo of the Interactive Tableau Dashboard](https://unemployment-analysis-and-prediction-in.onrender.com/)** 
+➡️ **[Live Demo of the Interactive Dashboard](https://unemployment-analysis-and-prediction-in.onrender.com/)** 
 
 ---
 
