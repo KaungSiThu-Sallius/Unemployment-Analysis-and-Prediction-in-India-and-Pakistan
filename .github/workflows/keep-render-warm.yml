@@ -1,0 +1,22 @@
+name: Keep Render Apps Warm (Business Hours)
+
+on:
+  schedule:
+    # Every 14 mins, 01:00-10:00 UTC (9:00 AM - 6:00 PM MYT), Mon-Fri
+    - cron: '*/14 1-10 * * 1-5'
+  workflow_dispatch:
+
+jobs:
+  ping-render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping all Render URLs
+        run: |
+          URLS=(
+            "https://unemployment-analysis-and-prediction-in.onrender.com/"
+            "https://querymate-ttog.onrender.com/"
+          )
+          for url in "${URLS[@]}"; do
+            status=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 "$url")
+            echo "$url -> HTTP $status"
+          done
