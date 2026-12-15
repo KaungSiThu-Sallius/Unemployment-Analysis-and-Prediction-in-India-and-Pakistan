@@ -1,0 +1,9 @@
+design,model,rmse,r2
+GroupKFold by country-year,Linear Regression,0.7051103783961844,0.9359907610207642
+GroupKFold by country-year,Random Forest (tuned),0.8004435363170583,0.9175121747655313
+GroupKFold by country-year,XGBoost (tuned),0.7763314202554317,0.9224069582805162
+Chronological hold-out (last 4 years),Linear Regression,1.59591936459633,-1.9119900894615713
+Chronological hold-out (last 4 years),Random Forest (tuned),2.208943560343008,-4.578754406548921
+Chronological hold-out (last 4 years),XGBoost (tuned),1.6084239334651957,-1.957801342010498
+Chronological hold-out (last 4 years),Naive last-value baseline,1.6867302318391046,-2.252814234369241
+Chronological hold-out (last 4 years),"ARIMA(1,1,0) baseline",1.794895106068999,-2.6833768192545535
